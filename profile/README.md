@@ -2,12 +2,6 @@
   <img src="https://raw.githubusercontent.com/The-Refabricators/.github/main/profile/title.png" alt="The Refabricators" width="720">
 </h1>
 
-<div align="center">
-
-![fabric](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/supported/fabric_vector.svg)
-
-</div>
-
 **The Refabricators** makes unofficial Fabric ports — refabrications — of Minecraft mods and the
 libraries they need. Each port keeps the original content, ids and behaviour while running on Fabric API.
 
