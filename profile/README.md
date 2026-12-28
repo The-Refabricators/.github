@@ -11,6 +11,7 @@ libraries they need. Each port keeps the original content, ids and behaviour whi
 |---|---|
 | [Industrial Foregoing Refabricated](https://github.com/The-Refabricators/Industrial-Foregoing) | Unofficial Fabric 1.21.1 port of Industrial Foregoing 3.6.40, with the bundled Graft compatibility shim and Titanium. |
 | [Create Refabricated](https://github.com/The-Refabricators/Create) | Unofficial Fabric 1.21.1 port of Create 6.0.0.0, with bundled Porting Lib, Ponder, Flywheel and Registrate. |
+| [Create Crafts & Additions Refabricated](https://github.com/The-Refabricators/Create-Crafts-Additions) | Unofficial Fabric 1.21.1 port of Create Crafts & Additions 1.7.2, with bundled Graft and optional Industrial Foregoing, JEI and CC:Tweaked support. |
 | _More refabrications are on the way._ | |
 
 ## Licensing
